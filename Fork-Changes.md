@@ -1,6 +1,6 @@
 # How this Fork Differs from the Official Repository
 
-This fork has been modified in a few ways to accommodate FrameForge Storyboard Studio.
+This fork has been modified (in the `jw/mods` branch) in a few ways to accommodate FrameForge Storyboard Studio.
 
 ## Texture Coordinate Transforms (AKA UV Transforms)
 
